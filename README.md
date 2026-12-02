@@ -1,6 +1,28 @@
+<div align="center">
+
 # Hi, I'm Anna 👋
 
-**AI-native Product Manager · Growth · Generalist** · Berlin
+**AI-native Product Manager · Growth · Generalist**
+
+**[Explore my projects ↓](#selected-projects)** · [Let's connect on LinkedIn →](https://www.linkedin.com/in/anna-saklakova/)
+
+Berlin · Open to PM roles in Berlin or remote in Germany
+
+</div>
+
+![Anna Saklakova: ideas into working products. Product thinking, design roots, and hands-on building, with Sidequest, Calorie Tracker, and Daily Glimmers.](docs/preview.svg)
+
+## Selected projects
+
+| Project | What you can try | Explore |
+| :--- | :--- | :--- |
+| **Sidequest** | Turn a rough idea into a focused MVP plan and a prompt for an AI builder. | **[Try the app →](https://my-sidequest.vercel.app/)** · [Read the story & code](https://github.com/anna-saklakova/side-quest-ai-assistant) |
+| **Calorie Tracker** | Log a meal with a photo and voice note, then review the estimate. | **[Try the app →](https://calorie-tracker-cyan-six.vercel.app/)** · [Read the story & code](https://github.com/anna-saklakova/calorie-tracker) |
+| **Daily Glimmers** | Save small good moments and revisit them in a calm personal journal. | **[Explore the product →](https://daily-glimmers.lovable.app/landing)** · [Read the story & code](https://github.com/anna-saklakova/daily-glimmers) |
+
+Sidequest opens directly. Calorie Tracker and the Daily Glimmers journal require an account; Daily Glimmers also has a public landing page.
+
+## About me
 
 I build and validate products hands-on. With AI and vibe-coding I test hypotheses fast, without pulling in the whole team, and then scale what works. I've already done this in real commercial projects.
 

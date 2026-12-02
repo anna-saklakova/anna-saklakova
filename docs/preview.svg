@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title description">
+  <title id="title">Anna Saklakova</title>
+  <desc id="description">Ideas into working products. Product thinking, design roots, and hands-on building. Three projects: Sidequest, Calorie Tracker, and Daily Glimmers.</desc>
+  <rect width="1200" height="380" rx="24" fill="#fcfaf6"/>
+  <circle cx="1070" cy="40" r="180" fill="#e8e0ff"/>
+  <circle cx="800" cy="360" r="140" fill="#f5eee4"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="55" y="59" width="34" height="34" rx="10" fill="#7044ed"/>
+    <text x="61" y="83" font-size="20" font-weight="700" fill="#fff">A.</text>
+    <text x="104" y="86" font-size="24" font-weight="700" fill="#252b34">Anna Saklakova</text>
+    <text x="56" y="178" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#252b34">Ideas into</text>
+    <text x="56" y="238" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#7044ed">working products.</text>
+    <text x="59" y="300" font-size="19" fill="#68707c">Product thinking. Design roots. Hands-on building.</text>
+    <rect x="666" y="77" width="470" height="240" rx="22" fill="#ddd4e7" opacity="0.45"/>
+    <rect x="660" y="69" width="470" height="240" rx="22" fill="#fff" stroke="#e9e3da"/>
+    <text x="692" y="109" font-size="14" font-weight="700" letter-spacing="1.6" fill="#68707c">EXPLORE MY PROJECTS</text>
+    <rect x="692" y="131" width="406" height="43" rx="12" fill="#f0ebff"/>
+    <circle cx="713" cy="152" r="6" fill="#7044ed"/>
+    <text x="733" y="159" font-size="20" font-weight="700" fill="#4c3092">Sidequest</text>
+    <path d="M1065 158L1077 146M1066 146H1077V157" fill="none" stroke="#7044ed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="692" y="184" width="406" height="43" rx="12" fill="#e6ece2"/>
+    <circle cx="713" cy="205" r="6" fill="#6b8f71"/>
+    <text x="733" y="212" font-size="20" font-weight="700" fill="#4f6b55">Calorie Tracker</text>
+    <path d="M1065 211L1077 199M1066 199H1077V210" fill="none" stroke="#4f6b55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="692" y="237" width="406" height="43" rx="12" fill="#fae9d8"/>
+    <circle cx="713" cy="258" r="6" fill="#d97424"/>
+    <text x="733" y="265" font-size="20" font-weight="700" fill="#aa591c">Daily Glimmers</text>
+    <path d="M1065 264L1077 252M1066 252H1077V263" fill="none" stroke="#aa591c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
